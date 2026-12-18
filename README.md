@@ -1,0 +1,1 @@
+# pharmacy-bin-card-pro
